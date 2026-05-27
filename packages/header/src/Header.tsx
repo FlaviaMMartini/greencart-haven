@@ -4,7 +4,7 @@ import { selectTotalItems } from 'shell/cartSlice';
 import CartModal from './CartModal';
 import './header.css';
 
-const NAV_LINKS = ['Home', 'Shop', 'About', 'Contact'] as const;
+const NAV_LINKS = ['Home', 'About', 'Service', 'Product', 'Contact'] as const;
 
 const Header: React.FC = () => {
   const [cartOpen, setCartOpen] = useState(false);
@@ -44,6 +44,14 @@ const Header: React.FC = () => {
           </nav>
 
           <div className="site-header__actions">
+            <button className="site-header__user-btn" aria-label="User account">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <circle cx="20" cy="20" r="20" fill="#f2f2f2" />
+                <circle cx="20" cy="16" r="5" stroke="#0b6434" strokeWidth="1.8" fill="none" />
+                <path d="M10 32c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="#0b6434" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+              </svg>
+            </button>
+
             <button
               className="site-header__cart-btn"
               onClick={openCart}
