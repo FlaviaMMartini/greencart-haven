@@ -63,8 +63,9 @@ describe('Header', () => {
   it('renders navigation links', () => {
     renderWithStore();
     expect(screen.getByText('Home')).toBeInTheDocument();
-    expect(screen.getByText('Shop')).toBeInTheDocument();
     expect(screen.getByText('About')).toBeInTheDocument();
+    expect(screen.getByText('Service')).toBeInTheDocument();
+    expect(screen.getByText('Product')).toBeInTheDocument();
     expect(screen.getByText('Contact')).toBeInTheDocument();
   });
 
