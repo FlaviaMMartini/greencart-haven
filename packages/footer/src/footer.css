@@ -1,0 +1,81 @@
+/* Footer component styles — based on design-tokens.json */
+.site-footer {
+  background: #c6ead7;
+  padding-top: 30px;
+  padding-bottom: 24px;
+}
+
+.site-footer__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 576px) {
+  .site-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1200px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.site-footer__section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.site-footer__heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0;
+}
+
+.site-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-footer__link {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.site-footer__link:hover {
+  color: #0b6434;
+  text-decoration: underline;
+}
+
+.site-footer__bottom {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(11, 100, 52, 0.2);
+  text-align: center;
+}
+
+.site-footer__bottom p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #7e7e7e;
+  margin: 0;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "greencart-haven",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"pnpm -r --parallel run start\"",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test -- --coverage"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  }
+}
