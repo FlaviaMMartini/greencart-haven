@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "concurrently \"pnpm -r --parallel run start\"",
+    "setup": "node scripts/setup.js",
+    "start": "pnpm -r --parallel run start",
     "build": "pnpm -r run build",
     "test": "pnpm -r run test -- --coverage"
   },
