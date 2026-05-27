@@ -1,4 +1,363 @@
 /* Cards component styles — based on design-tokens.json */
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+.hero-section {
+  background: #0b6434;
+  padding: 48px 0;
+}
+
+.hero-section__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 300px;
+}
+
+.hero-section__content {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-section__subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #c6ead7;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  max-width: 320px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.hero-section__title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.1;
+  margin: 0 0 32px;
+}
+
+.hero-section__btn {
+  background: #ffffff;
+  color: #0b6434;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 32px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.hero-section__btn:hover {
+  opacity: 0.9;
+}
+
+.hero-section__img-wrap {
+  flex-shrink: 0;
+  max-width: 520px;
+  width: 100%;
+}
+
+.hero-section__img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+@media (max-width: 767px) {
+  .hero-section__img-wrap {
+    display: none;
+  }
+
+  .hero-section__title {
+    font-size: 32px;
+  }
+}
+
+/* =========================================
+   CATEGORY SECTION
+   ========================================= */
+.cat-section {
+  background: #ffffff;
+  padding: 48px 0 32px;
+}
+
+.cat-section__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.cat-section__heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+}
+
+.cat-section__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: flex-start;
+}
+
+.cat-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.2s;
+  min-width: 110px;
+}
+
+.cat-tile:hover {
+  transform: translateY(-4px);
+}
+
+.cat-tile__img-wrap {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #ececec;
+  background: #f9f9f9;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.cat-tile--active .cat-tile__img-wrap {
+  border-color: #0b6434;
+  background: #DEF9EC;
+}
+
+.cat-tile__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cat-tile__img-wrap--all {
+  background: #f0fdf4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-color: #c6ead7;
+}
+
+.cat-tile--active .cat-tile__img-wrap--all {
+  background: #DEF9EC;
+  border-color: #0b6434;
+}
+
+.cat-tile__label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.cat-tile--active .cat-tile__label {
+  color: #0b6434;
+}
+
+.cat-section__dots {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.cat-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ececec;
+  display: block;
+  transition: background 0.2s, width 0.2s, border-radius 0.2s;
+}
+
+.cat-dot--active {
+  background: #0b6434;
+  width: 24px;
+  border-radius: 5px;
+}
+
+/* =========================================
+   FEATURED SECTION
+   ========================================= */
+.featured-section {
+  background: #ffffff;
+  padding: 48px 0;
+}
+
+.featured-section__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.featured-section__heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+}
+
+.featured-section__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .featured-section__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.featured-section__right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.featured-banner {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.featured-banner:hover {
+  opacity: 0.95;
+}
+
+.featured-banner--veg {
+  background: #d4c04c;
+  min-height: 340px;
+}
+
+.featured-banner--fruit {
+  background: #f4a0a0;
+  min-height: 160px;
+}
+
+.featured-banner--discount {
+  background: #ffffff;
+  border: 1px solid #ececec;
+  min-height: 160px;
+}
+
+.featured-banner__content {
+  flex: 1;
+  z-index: 1;
+}
+
+.featured-banner__eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.featured-banner__title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 16px;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.featured-banner--fruit .featured-banner__eyebrow,
+.featured-banner--fruit .featured-banner__title {
+  color: #ffffff;
+}
+
+.featured-banner__pct {
+  font-size: 48px;
+}
+
+.featured-banner__btn {
+  background: #0b6434;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.featured-banner__btn:hover {
+  opacity: 0.85;
+}
+
+.featured-banner__img {
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+  .featured-banner__img {
+    max-width: 120px;
+  }
+
+  .featured-banner__title {
+    font-size: 24px;
+  }
+
+  .featured-banner--veg {
+    min-height: 220px;
+  }
+}
+
+/* =========================================
+   CARDS SECTION (All Products)
+   ========================================= */
 .cards-section {
   background: #f2f2f2;
   padding: 40px 0;
@@ -141,14 +500,13 @@
   border: none;
   border-radius: 5px;
   padding: 10px;
-  width: 154px;
+  width: 100%;
   height: 44px;
   font-family: 'Montserrat', sans-serif;
   font-size: 20px;
   font-weight: 500;
   cursor: pointer;
   transition: opacity 0.2s ease;
-  align-self: flex-start;
   margin-top: auto;
 }
 
