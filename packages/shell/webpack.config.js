@@ -71,6 +71,9 @@ module.exports = (env, argv) => {
       hot: true,
       headers: { 'Access-Control-Allow-Origin': '*' },
     },
+    performance: {
+      hints: false,
+    },
     optimization: {
       splitChunks: {
         chunks: 'all',
